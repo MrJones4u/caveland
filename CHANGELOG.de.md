@@ -3,9 +3,13 @@
 
 # Neu in Caveland Revive
 
+## 1.1.1 (29. November 2026)
+
+- **Absturz behoben:** das Spiel konnte abstürzen, wenn ein Puzzlestück ins Bild kam.
+
 ## 1.1 (27. November 2026)
 
-### Größere Bildschirme, größere Höhlenansicht
+### Größere Bildschirme, größere Höhlen
 - **Spielfenster anpassbar:** an der unteren rechten Ecke des Rahmens um die Höhle ziehen und die Ansicht so groß machen, wie man möchte. Knöpfe, Zauberer und Infoleiste rücken mit, die Infoleiste bleibt mittig unter der Ansicht.
 - **Fenster und Vollbild:** das Spielfenster vergrößern oder maximieren, und die Höhlenansicht wächst mit.
 - **Zoom mit dem Mausrad:** von 50 % (viel mehr von der Höhle sehen) bis 400 %, immer um den Mauszeiger herum.
