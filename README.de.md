@@ -24,6 +24,14 @@ Englisch; bei anderen Windows-Sprachen auf Deutsch, wenn die Region deutschsprac
 
 Alle Änderungen, Version für Version: [CHANGELOG.de.md](CHANGELOG.de.md)
 
+## Nach Updates suchen
+
+Ab Version 1.2 sagt dir der Knopf unten rechts im Hauptmenü, ob es eine neue Version gibt.
+„Nach Updates suchen“ fragt einmal bei github.com nach; auf der Seite dahinter kannst du Caveland bei
+jedem Start selbst nachsehen lassen (aus, bis du das Häkchen setzt, oder starte das Spiel mit `/update`;
+`/noupdate` schaltet es aus). „Neue Version!“ blinkt, wenn es eine gibt, und zeigt, was neu ist.
+Über dich und deine Spielstände wird nichts gesendet. Nur GitHub sieht dabei deine IP-Adresse.
+
 ## Fehler melden, Ideen, Austausch
 
 - **Fehler gefunden?** Bitte unter [Issues](https://github.com/MrJones4u/caveland/issues) melden –
