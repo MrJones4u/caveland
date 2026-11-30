@@ -3,6 +3,20 @@
 
 # What's new in Caveland Revive
 
+## 1.2 (30 November 2026)
+
+### Stay up to date
+- **Update button in the main menu:** at the bottom right. "Check for updates" asks GitHub once
+  whether there is a new version; "New version!" flashes when there is one.
+- **Update page:** shows the version you are playing, what's new since then, and takes you to the
+  download with one click.
+- **Your choice:** Caveland only goes online when you ask it to. If you like, tick "Look for new
+  versions automatically at startup" on the update page. Nothing about you or your saved games is
+  sent. Only GitHub sees your IP address.
+
+### Also new
+- **F6 (UI scaling)** now always switches between 1x, 2x and 3x; the window keeps its size.
+
 ## 1.1.1 (29 November 2026)
 
 - **Crash fixed:** the game could crash when a puzzle piece came into view.
