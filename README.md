@@ -21,6 +21,14 @@ The game is available in both German and English and automatically selects the a
 
 All changes, version by version: [CHANGELOG.md](CHANGELOG.md)
 
+## Update check
+
+From version 1.2 on, the button at the bottom right of the main menu tells you about new versions.
+"Check for updates" asks github.com once; on the page behind it you can let Caveland look by itself
+at every start (off until you tick it, or start the game with `/update`; `/noupdate` turns it off).
+"New version!" flashes when there is one and shows what's new. Nothing about you or your saved games
+is sent. Only GitHub sees your IP address.
+
 ## Bug reports, ideas, discussion
 
 - **Found a bug?** Please report it under [Issues](https://github.com/MrJones4u/caveland/issues),
