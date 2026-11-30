@@ -3,6 +3,16 @@
 
 # Neu in Caveland Revive
 
+## 1.2 (30. November 2026)
+
+### Immer auf dem neuesten Stand
+- **Update-Knopf im Hauptmenü:** unten rechts. „Nach Updates suchen“ fragt einmal bei GitHub nach, ob es eine neue Version gibt; „Neue Version!“ blinkt, wenn es eine gibt.
+- **Update-Seite:** zeigt, welche Version du spielst, was seitdem neu ist, und führt mit einem Klick zum Download.
+- **Du entscheidest:** Caveland geht nur online, wenn du es willst. Auf Wunsch setzt du auf der Update-Seite das Häkchen „Beim Start automatisch nach neuen Versionen suchen“. Über dich und deine Spielstände wird nichts gesendet. Nur GitHub sieht dabei deine IP-Adresse.
+
+### Außerdem neu
+- **F6 (Oberfläche vergrößern)** schaltet jetzt immer zwischen 1x, 2x und 3x um; das Fenster behält seine Größe.
+
 ## 1.1.1 (29. November 2026)
 
 - **Absturz behoben:** das Spiel konnte abstürzen, wenn ein Puzzlestück ins Bild kam.
