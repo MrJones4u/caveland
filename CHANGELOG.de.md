@@ -3,6 +3,30 @@
 
 # Neu in Caveland Revive
 
+## 1.3 (3. Dezember 2026)
+
+### Warum geht hier nichts weiter?
+- **Ein blinkendes „i“ über festhängenden Baustellen:** wartet eine Leiter, Brücke, ein Tunnel oder ein Haus schon eine Weile, erscheint darüber ein „i“. In leichten Leveln nach 30 Sekunden, in schweren nach ein paar Minuten. Ein Klick auf das „i“ wählt die Baustelle aus.
+- **Der Grund im Infoblatt:** neben dem „i“ steht, worauf die Baustelle wartet, z. B. „Material fehlt: Holz“, „Nicht in Reichweite: Bambus“, „Alle Zwerge sind beschäftigt“ oder „Kein Weg hierher“, wenn kein Zwerg die Baustelle überhaupt erreichen kann.
+- **Baustellen geben nicht mehr auf:** eine Leiter oder Brücke, die lange gewartet hat, verschwand früher von selbst. Jetzt wartet sie weiter, bis du sie entfernst.
+
+### Schärfer auf großen Bildschirmen
+- **Folgt der Anzeigeskalierung von Windows:** das Spiel startet mit der Oberflächengröße, die zu deinem Bildschirm passt, und wird von Windows nicht mehr unscharf gezeichnet.
+- **F6 (Oberfläche vergrößern)** hat mehr Stufen: 1x, 1,25x, 1,5x, 1,75x, 2x, 2,5x und 3x.
+- **Scharfe Schrift** im Infoblatt und in den Listen, bei jeder Oberflächengröße.
+
+### Zwerge
+- **Tempel:** die Zwerge darin warten, bis die Gruppe vollständig ist, statt nach einer Weile zu gehen. Kommen nicht genug Zwerge, gehen sie; ein freier Zwerg, der näher ist, übernimmt den Platz von einem, der noch weit weg ist.
+
+### Spielen
+- **F7** schaltet jetzt zwischen normal, schnell und sehr schnell um.
+
+### Spielstände
+- Neue Spielstände merken sich auch die Oberflächengröße, ob die Musik an oder aus ist, und worauf die Baustellen warten.
+
+### Behoben
+- Der Musik-Knopf zeigte in einem neuen Spiel „an“, auch wenn die Musik aus war.
+
 ## 1.2 (30. November 2026)
 
 ### Immer auf dem neuesten Stand
