@@ -3,6 +3,39 @@
 
 # What's new in Caveland Revive
 
+## 1.3 (3 December 2026)
+
+### Why is nothing happening?
+- **A blinking "i" over stuck building sites:** when a ladder, bridge, tunnel or house has been
+  waiting for a while, an "i" appears over it. On easy levels after 30 seconds, on hard ones
+  after a few minutes. Click the "i" to select the site.
+- **The reason on the info sheet:** next to the "i" it says what the site is waiting for, e.g.
+  "Missing material: Wood", "No Bamboo in range", "All dwarfs are busy" or "No way to get here"
+  when no dwarf can reach the site at all.
+- **Building sites no longer give up:** a ladder or bridge that waited for a long time used to
+  vanish by itself. Now it keeps waiting until you remove it.
+
+### Sharper on big screens
+- **Follows your Windows display scaling:** the game starts with the UI size that matches your
+  screen and is no longer blurred by Windows.
+- **F6 (UI scaling)** now has more steps: 1x, 1.25x, 1.5x, 1.75x, 2x, 2.5x and 3x.
+- **Crisp text** on the info sheet and in the lists at every UI size.
+
+### Dwarfs
+- **Temple:** the dwarfs inside wait until the group is complete instead of leaving after a
+  while. If not enough dwarfs can come, they leave; a free dwarf who is closer takes the place
+  of one who is still far away.
+
+### Playing
+- **F7** now steps through normal, fast and very fast.
+
+### Save games
+- New save games also remember the UI size and whether the music is on or off, and what the
+  building sites are waiting for.
+
+### Fixed
+- The music button showed "on" in a new game even when the music was off.
+
 ## 1.2 (30 November 2026)
 
 ### Stay up to date
