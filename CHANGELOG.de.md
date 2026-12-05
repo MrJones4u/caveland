@@ -3,6 +3,18 @@
 
 # Neu in Caveland Revive
 
+## 1.4 (5. Dezember 2026)
+
+### Vorausplanen
+- **Die nächste Baustelle planen, bevor die letzte fertig ist:** ein Tunnel, eine Leiter oder Brücke kann jetzt auf einem Feld einer Baustelle beginnen oder enden, die noch gebaut wird. Sie wartet („Wartet auf die Baustelle davor“) und beginnt von selbst, sobald dieses Feld fertig ist. Kann sie nicht mehr gebaut werden, entfernt sie sich selbst.
+- **Geplantes und noch nicht Gebautes bleibt sichtbar:** geplante Tunnel, Leitern und Brücken zeigen ihre ganze Länge in Grau, auch hinter Fels, der noch nicht gegraben ist. 
+
+### Spielen
+- **Leertaste** wählt wieder das Werkzeug, das du zuletzt benutzt hast.
+
+### Lager
+- **Sammelplätze geben ab:** Baustellen können jetzt Material von einem Lagerplatz holen, der es von überall einsammelt, aber nur, wenn kein anderer Platz es hat. Bisher blieb das Material dort gesperrt, bis der Platz voll war.
+
 ## 1.3 (3. Dezember 2026)
 
 ### Warum geht hier nichts weiter?
