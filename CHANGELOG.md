@@ -3,6 +3,24 @@
 
 # What's new in Caveland Revive
 
+## 1.4 (5 December 2026)
+
+### Plan ahead
+- **Plan the next site before the last one is done:** a tunnel, ladder or bridge can now start
+  or end on a tile of one that is still being built. It waits ("Waits for the site before it")
+  and starts by itself as soon as that tile is finished. If it can never be built any more, it
+  removes itself.
+- **Planned and unbuilt parts stay visible:** planned tunnels, ladders and bridges show their
+  whole length in gray, even behind rock that is not dug yet. 
+
+### Playing
+- **Space bar** picks the tool you used last again.
+
+### Stores
+- **Gathering slots share:** building sites can now take material from a store slot that
+  gathers it from everywhere, but only when no other slot has it. Before, the material stayed
+  locked there until the slot was full.
+
 ## 1.3 (3 December 2026)
 
 ### Why is nothing happening?
