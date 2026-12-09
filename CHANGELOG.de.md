@@ -3,6 +3,11 @@
 
 # Neu in Caveland Revive
 
+## 1.5.1 (9. Dezember 2026)
+
+- **Der Zauberer lässt sich wieder schließen:** bei vergrößerter Oberfläche (F6 oder eine Windows-Anzeigeskalierung über 100 %) öffnete sich sein Fenster zu klein und ohne Knöpfe, und das Spiel blieb angehalten. Sein Video wächst jetzt auch mit der Oberfläche. Die Übersichtskarte und die Baupläne öffnen sich ebenfalls wieder in voller Größe.
+- **Absturz behoben:** das Spiel konnte abstürzen, wenn das letzte noch nicht gebaute Stück einer Leiter, eines Tunnels oder einer Brücke knapp außerhalb der Ansicht lag.
+
 ## 1.5 (9. Dezember 2026)
 
 ### Tastatur
