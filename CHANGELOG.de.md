@@ -3,6 +3,15 @@
 
 # Neu in Caveland Revive
 
+## 1.5 (9. Dezember 2026)
+
+### Tastatur
+- **Scrollen mit den Pfeiltasten oder W, A, S, D:** die Ansicht gleitet jetzt gleichmäßig, solange die Taste gedrückt ist, statt um einen halben Bildschirm zu springen. Mit gedrückter Umschalttaste geht es doppelt so schnell. W, A, S und D können keinem Merkzettel mehr zugewiesen werden.
+- **In den Tempeln** steuern W, A, S, D den Zwerg wie die Pfeiltasten, und Tab / Umschalt+Tab wechseln zum nächsten / vorigen Zwerg.
+
+### Fenster
+- **Auf größeren Bildschirmen gespeicherte Spiele passen wieder:** das Fenster bleibt auf dem Bildschirm, und die Spielansicht wird kleiner, bis die Kamerafenster daneben Platz haben, mit demselben Abstand wie vorher.
+
 ## 1.4 (5. Dezember 2026)
 
 ### Vorausplanen
