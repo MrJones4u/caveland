@@ -3,6 +3,15 @@
 
 # What's new in Caveland Revive
 
+## 1.5.1 (9 December 2026)
+
+- **The wizard can be closed again:** with a larger interface (F6, or a Windows display scale
+  above 100%) his window opened too small and without its buttons, and the game stayed paused.
+  His video now also grows with the interface. The overview map and the blueprints open at
+  their full size again too.
+- **Crash fixed:** the game could crash when the last unbuilt part of a ladder, tunnel or bridge
+  lay just outside the view.
+
 ## 1.5 (9 December 2026)
 
 ### Keyboard
