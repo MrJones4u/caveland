@@ -3,6 +3,27 @@
 
 # What's new in Caveland Revive
 
+## 1.5.2 (9 December 2026)
+
+### Stores
+- **See whether a new store is connected:** while you place a store, its outline turns gray
+  when no other store is close enough to pass material on to it. Stores 1 to 3 and the start
+  house form one network, the supermarket and the drugstore another one for food.
+- **Stores pass requests on:** when a site needs material that is too far away, the stores
+  near it sometimes ask the stores near them, and so on. A dwarf then brings the material
+  straight to the site. The easier the level, the more often this helps.
+- **Building sites of houses reach further:** they now fetch material from stores as far away
+  as stores themselves do.
+- **Odd boards in the start house:** when a store can't be built because the whole colony has
+  no boards, the start house finds a few, if the dwarfs search hard enough.
+
+On the "Very Hard" level only the longer reach applies.
+
+### Keyboard
+- **Ctrl+S saves the game** straight into its file. Only a game that has no name yet asks for
+  one. F2 still opens the save dialog.
+- **Alt+S** no longer changes the game speed.
+
 ## 1.5.1 (9 December 2026)
 
 - **The wizard can be closed again:** with a larger interface (F6, or a Windows display scale
