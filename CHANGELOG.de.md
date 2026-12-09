@@ -3,6 +3,19 @@
 
 # Neu in Caveland Revive
 
+## 1.5.2 (9. Dezember 2026)
+
+### Lager
+- **Sehen, ob ein neues Lager angebunden ist:** beim Platzieren wird der Umriss eines Lagers grau, wenn kein anderes Lager nahe genug ist, um ihm Material weiterzugeben. Lager 1 bis 3 und das Starthaus bilden ein Netz, der Supermarkt und der Drugstore ein eigenes für Lebensmittel.
+- **Lager geben Anfragen weiter:** braucht eine Baustelle Material, das zu weit weg ist, fragen die Lager in ihrer Nähe manchmal die Lager in deren Nähe, und so weiter. Ein Zwerg bringt das Material dann direkt zur Baustelle. Je leichter der Level, desto öfter hilft das.
+- **Baustellen von Häusern reichen weiter:** sie holen Material jetzt aus Lagern, die so weit weg sind, wie es Lager untereinander können.
+- **Ein paar Bretter im Starthaus:** kann ein Lager nicht gebaut werden, weil die ganze Kolonie keine Bretter hat, findet das Starthaus ein paar, wenn die Zwerge hart genug suchen.
+
+Im Level „Extrem“ gilt davon nur die größere Reichweite.
+
+### Tastatur
+- **Strg+S speichert das Spiel** direkt in seine Datei. Nur ein Spiel, das noch keinen Namen hat, fragt nach einem. F2 öffnet weiterhin den Speichern-Dialog.
+
 ## 1.5.1 (9. Dezember 2026)
 
 - **Der Zauberer lässt sich wieder schließen:** bei vergrößerter Oberfläche (F6 oder eine Windows-Anzeigeskalierung über 100 %) öffnete sich sein Fenster zu klein und ohne Knöpfe, und das Spiel blieb angehalten. Sein Video wächst jetzt auch mit der Oberfläche. Die Übersichtskarte und die Baupläne öffnen sich ebenfalls wieder in voller Größe.
