@@ -3,6 +3,19 @@
 
 # What's new in Caveland Revive
 
+## 1.5 (9 December 2026)
+
+### Keyboard
+- **Scroll with the arrow keys or W, A, S, D:** the view now glides smoothly while the key is
+  held, instead of jumping by half a screen. Hold Shift to scroll twice as fast. W, A, S and D
+  can no longer be given to a note (post-it).
+- **In the temples** W, A, S, D steer the dwarf like the arrow keys, and Tab / Shift+Tab
+  switch to the next / previous dwarf.
+
+### Window
+- **Games saved on a bigger screen fit again:** the window stays on the screen, and the game
+  view gets smaller until the camera windows fit next to it, with the same margin as before.
+
 ## 1.4 (5 December 2026)
 
 ### Plan ahead
